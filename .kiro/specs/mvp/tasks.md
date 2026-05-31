@@ -1,12 +1,12 @@
 # MVP Tasks
 
-- [ ] Scaffold Node TypeScript CLI with Vitest and build script.
-- [ ] Define finding, severity, section, and metadata types.
-- [ ] Add Markdown parser fixture tests.
-- [ ] Implement required section audit rules.
-- [ ] Implement local link and image reference checks.
-- [ ] Implement placeholder badge warning.
-- [ ] Implement metadata detection from package files and git remote.
-- [ ] Implement README generator with honest placeholders.
-- [ ] Implement CLI commands and terminal report rendering.
-- [ ] Add README install/run/test instructions and CI.
+- [x] Scaffold Node TypeScript CLI with Vitest and build script.
+- [x] Define finding, severity, section, and metadata types.
+- [x] Add Markdown parser fixture tests.
+- [x] Implement required section audit rules.
+- [x] Implement local link and image reference checks.
+- [x] Implement placeholder badge warning.
+- [x] Implement metadata detection from package files and git remote.
+- [x] Implement README generator with honest placeholders.
+- [x] Implement CLI commands and terminal report rendering.
+- [x] Add README install/run/test instructions and CI.
